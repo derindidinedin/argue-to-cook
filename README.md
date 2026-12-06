@@ -14,7 +14,7 @@ Two AI agents have to cook and deliver soup together in [Overcooked-AI](https://
 
 - Agents given the intentions **learned faster on all six seeds**, on both convergence measures.
 - Executed directly by a scripted controller, the framework's intentions **matched a strong fixed role split at 11.0 soups per episode**.
-- Final performance was **not detectably better** than the PPO baseline (+0.24 soups per episode, Holm-corrected p = 0.748). The framework's value here is interpretable coordination and faster learning, not a higher final score.
+- Final performance was **not detectably better** than the PPO baseline (+0.24 soups per episode, Holm-corrected p = 0.748). The framework's value here is interpretable coordination and faster learning.
 
 **How it was tested**
 
